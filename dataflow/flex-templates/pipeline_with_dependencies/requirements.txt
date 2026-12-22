@@ -304,7 +304,7 @@ opentelemetry-semantic-conventions==0.64b0
     # via
     #   google-cloud-spanner
     #   opentelemetry-sdk
-orjson==3.11.9
+orjson==3.13.0
     # via apache-beam
 packaging==26.2
     # via
@@ -313,7 +313,7 @@ packaging==26.2
     #   google-cloud-bigquery
 pg8000==1.31.5
     # via apache-beam
-pillow==12.3.0
+pillow==13.0.0
     # via apache-beam
 pluggy==1.6.0
     # via keyrings-google-artifactregistry-auth
